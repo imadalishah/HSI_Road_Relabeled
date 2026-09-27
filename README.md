@@ -10,7 +10,7 @@ Official repository for the manuscript: **"[HSI-Road Relabeled: Surface-Aware Ro
 
 ## 📌 Abstract
 
-The HSI-Road dataset provides paired RGB and 25-channel NIR images with binary masks but no surface-level labels. This repository introduces a manually relabelled six-class taxonomy (**Non-drivable**, **Asphalt**, **Concrete**, **Dirt**, **Water**, and **Grass**) and an RGB-to-NIR registration pipeline with corresponding registered annotations.
+The [HSI-Road](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road) dataset provides paired RGB and 25-channel NIR images with binary masks but no surface-level labels. This repository introduces a manually relabelled six-class taxonomy (**Non-drivable**, **Asphalt**, **Concrete**, **Dirt**, **Water**, and **Grass**) and an RGB-to-NIR registration pipeline with corresponding registered annotations.
 
 Six semantic segmentation models (SSMs) are evaluated across four input modal configurations:
 * **$\text{RGB}_{\text{ori}}$**: Original-resolution RGB.
