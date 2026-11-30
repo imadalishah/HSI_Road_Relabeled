@@ -28,7 +28,7 @@ We refine the binary road masks into six detailed surface and off-road categorie
 
 | Class ID | Class Name | Description & Scope |
 | :---: | :--- | :--- |
-| **0** | **Background** | Roadside structures, vegetation, pedestrians, obstacles and everything else the rest of classes |
+| **0** | **Background** | Roadside structures, vegetation, pedestrians, and everything else not covered by the other classes |
 | **1** | **Asphalt** | Paved asphalt roadways |
 | **2** | **Concrete** | Concrete paths and road sections |
 | **3** | **Dirt** | Unpaved dirt roads, soil tracks, and gravel paths |
