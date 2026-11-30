@@ -59,7 +59,7 @@ HSI-Road Pair ──┼──► RGB_reg  (Registered Low-Res RGB:      [3, 192,
 
 ---
 
-## 📁 Repository Structure (Updating Soon)
+## 📁 Repository Structure (To be updated...)
 
 ```text
 ├── annotations/
@@ -88,7 +88,7 @@ HSI-Road Pair ──┼──► RGB_reg  (Registered Low-Res RGB:      [3, 192,
 
 ## 📖 Citation
 
-If you use this relabelled dataset, registration pipeline, or benchmark setup in your research, please cite our paper and original dataset authors/contribution:
+If you use this repository in your work, please acknowledge the relevant contributors:
 
 For Six Class Annotation, registration pipeline or allied data:
 ```bibtex
