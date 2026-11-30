@@ -4,7 +4,7 @@ Official repository for the manuscript: **"[HSI-Road Relabeled: Surface-Aware Ro
 
 **Important**: Usage of the dataset (in any form or shape) must adhere to the [original HSI-Road](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road) non-commercial and distribution license.
 
-> ⚠️ **Release Status:** The manuscript has been presented at IEEE WHISPERS. The Annotation masks, RGB-to-NIR registration code with meta-data, model configurations, and benchmark evaluation scripts will be made publicly available soon.
+> ⚠️ **Release Status:** The Annotation masks, RGB-to-NIR registration code with meta-data, model configurations, and benchmark evaluation scripts will be made publicly available soon.
 
 ---
 
