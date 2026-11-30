@@ -4,13 +4,13 @@ Official repository for the manuscript: **"[HSI-Road Relabeled: Surface-Aware Ro
 
 **Important**: Usage of the dataset (in any form or shape) must adhere to the [original HSI-Road](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road) non-commercial and distribution license.
 
-> ⚠️ **Release Status:** The manuscript is currently under peer review. Annotation masks, registration code, model configurations, and benchmark evaluation scripts will be made publicly available soon.
+> ⚠️ **Release Status:** The manuscript has been presented at IEEE WHISPERS. The Annotation masks, RGB-to-NIR registration code with meta-data, model configurations, and benchmark evaluation scripts will be made publicly available soon.
 
 ---
 
 ## 📌 Abstract
 
-The [HSI-Road](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road) dataset provides paired RGB and 25-channel NIR images with binary masks but no surface-level labels. This repository introduces a manually relabelled six-class taxonomy (**Non-drivable**, **Asphalt**, **Concrete**, **Dirt**, **Water**, and **Grass**) and an RGB-to-NIR registration pipeline with corresponding registered annotations.
+The [HSI-Road](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road) dataset provides paired RGB and 25-channel NIR images with binary masks but no surface-level labels. This repository introduces a manually relabelled six-class taxonomy (**Background**, **Asphalt**, **Concrete**, **Dirt**, **Water**, and **Grass**) and an RGB-to-NIR registration pipeline with corresponding registered annotations.
 
 Six semantic segmentation models (SSMs) are evaluated across four input modal configurations:
 * **$\text{RGB}_{\text{ori}}$**: Original-resolution RGB.
@@ -28,7 +28,7 @@ We refine the binary road masks into six detailed surface and off-road categorie
 
 | Class ID | Class Name | Description & Scope |
 | :---: | :--- | :--- |
-| **0** | **Non-drivable** | Roadside structures, non-navigable terrain, vegetation, pedestrians, and obstacles |
+| **0** | **Background** | Roadside structures, non-navigable terrain, vegetation, pedestrians, and obstacles |
 | **1** | **Asphalt** | Paved asphalt roadways |
 | **2** | **Concrete** | Concrete paths and road sections |
 | **3** | **Dirt** | Unpaved dirt roads, soil tracks, and gravel paths |
