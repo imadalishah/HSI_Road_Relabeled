@@ -1,4 +1,4 @@
-# Extending HSI-Road Dataset: From Binary Labels to Six-Class Surface-Oriented Taxonomy
+# Extending HSI-Road from Binary to Surface-Oriented Taxonomy
 
 Official repository for the manuscript: **"[HSI-Road Relabeled: Surface-Aware Road-Scene Segmentation](https://doi.org/10.48550/arXiv.2609.12151)"**
 
