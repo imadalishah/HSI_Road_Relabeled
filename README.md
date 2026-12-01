@@ -68,6 +68,11 @@ HSI-Road Pair ──┼──► RGB_reg  (Registered Low-Res RGB:      [3, 192,
 
 ---
 
+### Original RGB to $\text{RGB}_{\text{align.}}$ Processing
+python rgbNirAlignment.py --transforms alignment_transforms.csv --images-dir hsi_road/images --rgb-output-dir data/images/aligned
+
+---
+
 ## License
 
 * The **original raw RGB and 25-channel NIR images along with their masks** belong to the original [HSI-Road dataset](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road). Please adhere to their outlined license.
