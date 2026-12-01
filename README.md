@@ -4,7 +4,15 @@ Official repository for the manuscript: **"[HSI-Road Relabeled: Surface-Aware Ro
 
 **Important**: Usage of the dataset (in any form or shape) must adhere to the [original HSI-Road](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road) non-commercial and distribution license.
 
-> ⚠️ **Release Status:** The Annotation masks, RGB-to-NIR registration code with meta-data, model configurations, and benchmark evaluation scripts will be made publicly available soon.
+> ⚠️ **Release Status:**
+>
+> **[01-Dec-2026] Released:**
+> - [Relabeled](https://github.com/imadalishah/HSI_Road_Relabeled/tree/main/masks/relabelledRGB) and [aligned (RGB-to-NIR)](https://github.com/imadalishah/HSI_Road_Relabeled/tree/main/masks/relabelledAligned) annotation masks
+> - Dataset split [JSON](https://github.com/imadalishah/HSI_Road_Relabeled/blob/main/hsi_road_splits.json)
+>
+> **[10-Sep-2026]Coming Soon:**
+> - RGB-to-NIR registration code and metadata
+> - Model configurations and benchmark evaluation scripts
 
 ---
 
