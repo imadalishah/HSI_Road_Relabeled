@@ -48,9 +48,6 @@ python registration/rgbNirAlignment.py \
 | :--- | :--- | :--- |
 | `data/images/aligned/{id}_rgb.tif` | 192 × 384 × 3, `uint8` (H × W × C) | **RGB_reg**: RGB registered to the NIR grid |
  
-Each RGB image is resized to 384 × 192 (bicubic), then warped with its stored 2 × 3 affine (bicubic,
-reflected border). The registered masks in `annotations/relabelledAligned/` were made with the **same**
-affine (nearest-neighbour interpolation, so label values are never blended), so they line up with this output.
  
 Useful options:
  
