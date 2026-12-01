@@ -68,26 +68,6 @@ HSI-Road Pair ──┼──► RGB_reg  (Registered Low-Res RGB:      [3, 192,
 
 ---
 
-## 📁 Repository Structure (To be updated...)
-
-```text
-├── annotations/
-│   ├── train/                 # 6-class semantic segmentation masks
-│   ├── val/
-│   └── test/
-├── registration/
-│   ├── rgb_nir_register.py    # RGB-to-NIR registration pipeline
-│   └── registered_masks/      # Co-registered spatial annotations
-├── models/                    # Implementation of the 6 evaluated SSMs
-├── configs/                   # Experiment configs for RGB_ori, RGB_reg, NIR, RGBN_stk
-├── evaluate.py                # Evaluation script (mIoU, F1, Per-class metrics)
-├── LICENSE.md                 # CC BY-NC 4.0 License details
-└── README.md
-
-```
-
----
-
 ## 📜 License
 
 * The **original raw RGB and 25-channel NIR images along with their masks** belong to the original [HSI-Road dataset](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road). Please adhere to their outlined license.
