@@ -1,7 +1,8 @@
 """
 models_factory.py
 
-Creates segmentation models for the requested architecture.
+Creates segmentation models from SMP library for the passed architecture.
+Except CBAM from custom file as CBAM has to be integrated in SC of UNet.
 """
 
 import segmentation_models_pytorch as smp
