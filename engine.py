@@ -18,7 +18,7 @@ import csv
 def _generate_colormap(num_classes, seed=42):
     """
     Deterministic, distinct-ish BGR color per class (for cv2.imwrite).
-    Class 0 is fixed to black (typically background/"Others").
+    Class 0 is fixed to black (for "Background"/"Other").
     Used as a fallback when no fixed class_colors are supplied.
     """
     rng = np.random.RandomState(seed)
