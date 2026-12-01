@@ -1,5 +1,5 @@
 
-workspace = "/mnt/datasets/HyperSenseDatasets/Imad_Processed/HSI_Road_Relabelled"
+workspace = "/mnt/datasets/HSI_Road_Relabelled"
 datasetConfig = {
     # Original dataset RGB resolution images (3, 704x1280): *_rgb.tif
     "orig_RGB": {
