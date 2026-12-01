@@ -1,4 +1,4 @@
-# Extending HSI-Road from Binary to Surface-Oriented Taxonomy
+# HSI-Road Relabeld: From Binary to Surface-Oriented Taxonomy
 
 Official repository for the manuscript: **"[HSI-Road Relabeled: Surface-Aware Road-Scene Segmentation](https://doi.org/10.48550/arXiv.2609.12151)"**
 
@@ -17,7 +17,7 @@ Official repository for the manuscript: **"[HSI-Road Relabeled: Surface-Aware Ro
 
 ---
 
-## 📌 Abstract
+## Abstract
 
 The [HSI-Road](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road) dataset provides paired RGB and 25-channel NIR images with binary masks but no surface-level labels. This repository introduces a manually relabelled six-class taxonomy (**Background**, **Asphalt**, **Concrete**, **Dirt**, **Water**, and **Grass**) and an RGB-to-NIR registration pipeline with corresponding registered annotations.
 
@@ -31,7 +31,7 @@ The benchmark quantifies the combined effect of registration and spatial-resolut
 
 ---
 
-## 🏷️ Relabelled Six-Class Taxonomy
+## Relabelled Six-Class Taxonomy
 
 We refine the binary road masks into six detailed surface and off-road categories:
 
@@ -46,7 +46,7 @@ We refine the binary road masks into six detailed surface and off-road categorie
 
 ---
 
-## ⚙️ Input Configurations & Benchmark
+## Input Configurations
 
 The evaluation pipeline tests 6 SSMs across 4 distinct modal configurations to analyze multimodal surface perception:
 
@@ -68,14 +68,14 @@ HSI-Road Pair ──┼──► RGB_reg  (Registered Low-Res RGB:      [3, 192,
 
 ---
 
-## 📜 License
+## License
 
 * The **original raw RGB and 25-channel NIR images along with their masks** belong to the original [HSI-Road dataset](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road). Please adhere to their outlined license.
 * The **6-class annotations (for original RGB and RGB+NIR aligned), registration pipeline, and allied code/data** in this repository are licensed under the [CC BY-NC 4.0](LICENSE.md).
 
 ---
 
-## 📖 Citation
+## Acknowledgement
 
 If you use this repository in your work, please acknowledge the relevant contributors:
 
