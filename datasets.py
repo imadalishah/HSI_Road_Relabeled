@@ -1,7 +1,7 @@
 """
 datasets.py
 
-Dataset utilities for the HSI Road Segmentation project.
+Dataset utilities for the HSI Road Relabelled Data
 """
 
 import os
@@ -154,7 +154,7 @@ def load_splits(splits_path, available_stems=None):
         (e.g. via HSIRoadDataset.discover_stems). If provided, the loaded
         splits are intersected with this set and any JSON stems missing on
         disk are reported rather than silently causing FileNotFoundErrors
-        later during training.
+        during training.
 
     Returns
     -------
