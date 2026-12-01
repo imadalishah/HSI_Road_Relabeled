@@ -1,0 +1,15 @@
+# PyTorch: install separately with the correct CUDA build for your machine
+# `pip install -r requirements.txt` alone is not reliable for getting a
+# CUDA-enabled torch; a plain `pip install torch` may silently
+# resolve to a CPU-only wheel.
+torch>=2.0
+torchvision
+
+PyQt5>=5.15
+Pillow>=9.0
+numpy>=1.22
+segmentation-models-pytorch
+timm
+tifffile
+opencv-python
+tqdm
