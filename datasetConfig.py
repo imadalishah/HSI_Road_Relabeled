@@ -1,5 +1,5 @@
 
-workspace = "/mnt/datasets/HSI_Road_Relabelled"
+workspace = "/mnt/datasets/HSI_Road_Relabelled"    # Change according to own dataset location
 datasetConfig = {
     # Original dataset RGB resolution images (3, 704x1280): *_rgb.tif
     "orig_RGB": {
