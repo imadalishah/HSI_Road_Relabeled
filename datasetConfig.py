@@ -1,11 +1,10 @@
 
-workspace = "/mnt/datasets/HSI_Road_Relabelled"    # Change according to own dataset location
 datasetConfig = {
     # Original dataset RGB resolution images (3, 704x1280): *_rgb.tif
     "orig_RGB": {
-        "image_path" : f"{workspace}/images/original",
+        "image_path" : "/mnt/datasets/HyperSenseDatasets/Imad_Processed/HSI_Road_Relabelled/images/original",
         "image_suffix": "_rgb.tif",
-        "mask_path" : f"{workspace}/masks/original",
+        "mask_path" : "/mnt/datasets/HyperSenseDatasets/Imad_Processed/HSI_Road_Relabelled/masks/original",
         "mask_suffix": "_rgb.tif",
         "channels" : 3,
         "resolution": (704,1280),
@@ -14,9 +13,9 @@ datasetConfig = {
 
     # Original dataset NIR resolution images (25, 192x384): *_nir.tif
     "orig_NIR": {
-        "image_path" : f"{workspace}/images/original",
+        "image_path" : "/mnt/datasets/HyperSenseDatasets/Imad_Processed/HSI_Road_Relabelled/images/original",
         "image_suffix": "_nir.tif",
-        "mask_path" : f"{workspace}/masks/original",
+        "mask_path" : "/mnt/datasets/HyperSenseDatasets/Imad_Processed/HSI_Road_Relabelled/masks/original",
         "mask_suffix": "_nir.tif",
         "channels" : 25,
         "resolution": (192,384),
@@ -25,9 +24,9 @@ datasetConfig = {
 
     # Relabelled RGB, with original resolution images  (3, 704x1280): *_rgb.tif,
     "orig_relabel_RGB": {
-        "image_path" : f"{workspace}/images/original",
+        "image_path" : "/mnt/datasets/HyperSenseDatasets/Imad_Processed/HSI_Road_Relabelled/images/original",
         "image_suffix": "_rgb.tif",
-        "mask_path" : f"{workspace}/masks/relabelledRGB/final",
+        "mask_path" : "/mnt/datasets/HyperSenseDatasets/Imad_Processed/HSI_Road_Relabelled/masks/relabelledRGB/final",
         "mask_suffix": "_rgb.png",
         "channels" : 3,
         "resolution": (704,1280),
@@ -36,9 +35,9 @@ datasetConfig = {
 
     # Relabelled-and-aligned RGB, with original resolution images  (3, 704x1280): *_rgb.tif,
     "align_relabel_RGB": {
-        "image_path" : f"{workspace}/images/aligned",
+        "image_path" : "/mnt/datasets/HyperSenseDatasets/Imad_Processed/HSI_Road_Relabelled/images/aligned",
         "image_suffix": "_rgb.tif",
-        "mask_path" : f"{workspace}/masks/relabelledAligned/final",
+        "mask_path" : "/mnt/datasets/HyperSenseDatasets/Imad_Processed/HSI_Road_Relabelled/masks/relabelledAligned/final",
         "mask_suffix": "_mask.png",
         "channels" : 3,
         "resolution": (192,384),
@@ -47,9 +46,9 @@ datasetConfig = {
 
     # NIR with 6-class labels, using relabelle-and-aligned RGB masks
     "relabel_NIR": {
-        "image_path" : f"{workspace}/images/original",
+        "image_path" : "/mnt/datasets/HyperSenseDatasets/Imad_Processed/HSI_Road_Relabelled/images/original",
         "image_suffix": "_nir.tif",
-        "mask_path" : f"{workspace}/masks/relabelledAligned/final",
+        "mask_path" : "/mnt/datasets/HyperSenseDatasets/Imad_Processed/HSI_Road_Relabelled/masks/relabelledAligned/final",
         "mask_suffix": "_mask.png",
         "channels" : 25,
         "resolution": (192,384),
@@ -58,11 +57,11 @@ datasetConfig = {
 
     # Fusion Orig NIR with Align RGB, using orig NIR Masks
     "Fusion_OrigClasses": {
-        "image_path" : f"{workspace}/images/aligned", # For align_RGB: 192x384
+        "image_path" : "/mnt/datasets/HyperSenseDatasets/Imad_Processed/HSI_Road_Relabelled/images/aligned", # For align_RGB: 192x384
         "image_suffix": "_rgb.tif",
-        "nir_path": f"{workspace}/images/original",   # For orig NIR: 192x384
+        "nir_path": "/mnt/datasets/HyperSenseDatasets/Imad_Processed/HSI_Road_Relabelled/images/original",   # For orig NIR: 192x384
         "nir_suffix": "_nir.tif",
-        "mask_path": f"{workspace}/masks/original",
+        "mask_path": "/mnt/datasets/HyperSenseDatasets/Imad_Processed/HSI_Road_Relabelled/masks/original",
         "mask_suffix": "_nir.tif",
         "rgb_channels": 3,
         "nir_channels": 25,
@@ -73,11 +72,12 @@ datasetConfig = {
 
     # Fusion Align & Relabelled RGB with NIR, using aligned_relabelled Masks
     "Fusion_Align_Rel": {
-        "image_path" : f"{workspace}/images/aligned", # For align_RGB: 192x384
+        # "path" : r"D:/Downloads_Backup/5. Datasets/HSI_Road/final_data/images/aligned",
+        "image_path" : "/mnt/datasets/HyperSenseDatasets/Imad_Processed/HSI_Road_Relabelled/images/aligned", # For align_RGB: 192x384
         "image_suffix": "_rgb.tif",
-        "nir_path": f"{workspace}/images/original",   # For orig NIR: 192x384
+        "nir_path": "/mnt/datasets/HyperSenseDatasets/Imad_Processed/HSI_Road_Relabelled/images/original",   # For orig NIR: 192x384
         "nir_suffix": "_nir.tif",
-        "mask_path" : f"{workspace}/masks/relabelledAligned/final",
+        "mask_path" : "/mnt/datasets/HyperSenseDatasets/Imad_Processed/HSI_Road_Relabelled/masks/relabelledAligned/final",
         "mask_suffix": "_mask.png",
         "rgb_channels": 3,
         "nir_channels": 25,
