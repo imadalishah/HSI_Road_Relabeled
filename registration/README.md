@@ -14,8 +14,8 @@ are already in this repository.
 | Item | Source |
 | :--- | :--- |
 | Original RGB + NIR images (`images/{id}_rgb.tif`, `images/{id}_nir.tif`) | [HSI-Road](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road) |
-| Per-image RGB→NIR transforms (`alignment_transforms.csv`) | this repository: `registration/` |
-| Registration script (`rgbNirAlignment.py`) | this repository: `registration/` |
+| Per-image RGB→NIR transforms  | [alignment_transforms.csv](https://github.com/imadalishah/HSI_Road_Relabeled/blob/main/registration/alignment_transforms.csv) |
+| Registration script  | [rgbNirAlignment.py](https://github.com/imadalishah/HSI_Road_Relabeled/blob/main/registration/rgbNirAlignment.py) |
  
 Python ≥ 3.9 with:
  
