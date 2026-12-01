@@ -2,7 +2,7 @@
 main.py
 -------
 Runs UNet / DeepLabV3+ / SegFormer training for every modality:
-    orig_RGB, aligned_RGB, NIR_only, aligned_RGB_NIR_fusion
+    orig_relabel_RGB, align_relabel_RGB, relabel_NIR and Fusion_Align_Rel
 
 Usage
 -----
