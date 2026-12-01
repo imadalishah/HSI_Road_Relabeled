@@ -40,8 +40,8 @@ Run from the repository root:
 ```bash
 python registration/rgbNirAlignment.py \
     --transforms      registration/alignment_transforms.csv \
-    --images-dir      hsi_road/images \
-    --rgb-output-dir  data/images/aligned
+    --images-dir images/original \
+    --rgb-output-dir images/aligned
 ```
  
 | Output | Shape / type | Content |
