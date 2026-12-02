@@ -63,14 +63,6 @@ HSI-Road Pair ──┼──► RGB_reg  (Registered Low-Res RGB:      [3, 192,
                 └──► RGBN_stk (Channel-stacked RGB_reg+NIR: [28, 192, 384])
 ```
 
-### Key Dataset Findings
-
-* **$\text{RGB}_{\text{ori}}$** achieves the highest overall performance across SSMs and Class wise metrics.
-* **$\text{RGBN}_{\text{stk}}$** consistently improves over both single-modal **$\text{RGB}_{\text{reg}}$** and **$\text{NIR}$** for 5 out of 6 evaluated SSMs.
-* **Water** shows the most significant, consistent class-level gain under $\text{RGBN}_{\text{stk}}$, while **Grass** segmentation performance remains heavily configuration-dependent.
-
----
-
 ## Usage
  
 ### $\text{RGB}_{\text{ori}}$ to $\text{RGB}_{\text{reg}}$ Processing
@@ -90,6 +82,14 @@ python rgbNirAlignment.py \
 | `--images-dir` | Directory containing the original HSI-Road images |
 | `--rgb-output-dir` | Output directory for the registered RGB images |
  
+---
+
+### Key Dataset Findings
+
+* **$\text{RGB}_{\text{ori}}$** achieves the highest overall performance across SSMs and Class wise metrics.
+* **$\text{RGBN}_{\text{stk}}$** consistently improves over both single-modal **$\text{RGB}_{\text{reg}}$** and **$\text{NIR}$** for 5 out of 6 evaluated SSMs.
+* **Water** shows the most significant, consistent class-level gain under $\text{RGBN}_{\text{stk}}$, while **Grass** segmentation performance remains heavily configuration-dependent.
+
 ---
 
 ## License
