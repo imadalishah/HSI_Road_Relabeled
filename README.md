@@ -46,7 +46,7 @@ We refine the binary road masks into six detailed surface and off-road categorie
 ## Repository Structure
  
 ```text
-.
+HSI_Road_Relabeled/
 ├── images/
 │   ├── original/             # Original RGB and NIR tif files
 │   └── aligned/              # RGB-to-NIR aligned images
