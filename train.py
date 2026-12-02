@@ -1,5 +1,5 @@
 """
-main.py
+train.py
 -------
 Runs UNet / DeepLabV3+ / SegFormer training for every modality:
     orig_relabel_RGB, align_relabel_RGB, relabel_NIR and Fusion_Align_Rel
