@@ -1,6 +1,6 @@
 # HSI-Road Relabelled: From Binary to Surface-Oriented Taxonomy
 
-Official repository for the manuscript: **"[HSI-Road Relabeled: Surface-Aware Road-Scene Segmentation](https://doi.org/10.48550/arXiv.2609.12151)"**
+Official repository for the manuscript: **"[HSI-Road Relabelled: Surface-Aware Road-Scene Segmentation](https://doi.org/10.48550/arXiv.2609.12151)"**
 
 **Important**: Usage of the dataset (in any form or shape) must adhere to the [original HSI-Road](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road) non-commercial and distribution license.
 
@@ -10,7 +10,7 @@ Official repository for the manuscript: **"[HSI-Road Relabeled: Surface-Aware Ro
 > - [Registration](https://github.com/imadalishah/HSI_Road_Relabeled/tree/main/registration) code and required metadata
 >
 > **[01-Dec-2026] Release:**
-> - [Relabeled](https://github.com/imadalishah/HSI_Road_Relabeled/tree/main/masks/relabelledRGB) and [aligned (RGB-to-NIR)](https://github.com/imadalishah/HSI_Road_Relabeled/tree/main/masks/relabelledAligned) annotation masks
+> - [Relabelled](https://github.com/imadalishah/HSI_Road_Relabeled/tree/main/masks/relabelledRGB) and [aligned (RGB-to-NIR)](https://github.com/imadalishah/HSI_Road_Relabeled/tree/main/masks/relabelledAligned) annotation masks
 > - Dataset split [JSON](https://github.com/imadalishah/HSI_Road_Relabeled/blob/main/hsi_road_splits.json)
 > - Training codebase
 >
