@@ -14,7 +14,7 @@ Official repository for the manuscript: **"[HSI-Road Relabelled: Surface-Aware R
 
 ---
 
-## Abstract
+## Background
 
 The Original HSI-Road dataset provides paired RGB and 25-channel NIR images with binary masks but no surface-level labels. This repository introduces a manually relabelled six-class taxonomy (**Background**, **Asphalt**, **Concrete**, **Dirt**, **Water**, and **Grass**) and an RGB-to-NIR registration pipeline with corresponding registered annotations.
 
@@ -23,8 +23,6 @@ Six semantic segmentation models are evaluated across four input modality config
 * **$\text{RGB}_{\text{reg}}$**: Registered low-resolution RGB aligned with NIR space.
 * **$\text{NIR}$**: 25-channel Near-Infrared images.
 * **$\text{RGBN}_{\text{stk}}$**: Channel-stacked $\text{RGB}_{\text{reg}}$–NIR representation.
-
-The benchmark quantifies the combined effect of registration and spatial-resolution reduction on RGB, along with evaluating NIR and $\text{RGBN}_{\text{stk}}$ configurations using per-class/mean IoU and F1 scores.
 
 ---
 
@@ -135,14 +133,6 @@ python train.py --modalities orig_NIR relabel_NIR   # train specific modalities
 | `relabel_NIR` | NIR | Relabelled aligned masks |
 | `Fusion_OrigClasses` | RGBN<sub>stk</sub> | Original binary masks |
 | `Fusion_Align_Rel` | RGBN<sub>stk</sub> | Relabelled aligned masks |
-
----
-
-## Key Relabelled Dataset Findings
-
-* **$\text{RGB}_{\text{ori}}$** achieves the highest overall performance across models and class-wise metrics.
-* **$\text{RGBN}_{\text{stk}}$** consistently improves over both single-modal **$\text{RGB}_{\text{reg}}$** and **$\text{NIR}$** for 5 out of 6 evaluated models.
-* **Water** shows the most significant, consistent class-level gain under $\text{RGBN}_{\text{stk}}$, while **Grass** segmentation performance remains heavily configuration-dependent.
 
 ---
 
