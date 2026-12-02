@@ -2,9 +2,9 @@
 
 Official repository for the manuscript: **"[HSI-Road Relabelled: Surface-Aware Road-Scene Segmentation](https://doi.org/10.48550/arXiv.2609.12151)"**
 
-**Important**: Usage of the dataset (in any form or shape) must adhere to the [original HSI-Road](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road) non-commercial and distribution license.
-
-> ⚠️ **Repository Status:**
+> **Important:** Any use of this dataset, in any form, must adhere to the non-commercial and distribution license of the [original HSI-Road dataset](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road).
+ 
+> ⚠️ **Repository status**
 >
 > **[02-Dec-2026] Release:** [Registration](https://github.com/imadalishah/HSI_Road_Relabeled/tree/main/registration) code and allied metadata
 >
@@ -42,6 +42,29 @@ We refine the binary road masks into six detailed surface and off-road categorie
 | **5** | **Grass** | Road side drivable grassy patches |
 
 ---
+ 
+## Repository Structure
+ 
+```text
+.
+├── images/
+│   ├── original/             # Original RGB and NIR tif files
+│   └── align/                # RGB-to-NIR aligned images
+├── masks/
+│   ├── relabelledRGB/        # Six-class masks for the original-resolution RGB images
+│   └── relabelledAligned/    # Six-class masks registered to NIR space
+├── registration/
+│   ├── rgbNirAlignment.py    # RGB-to-NIR registration script
+│   └── alignment_transforms.csv
+├── hsi_road_splits.json      # Train/val/test split
+├── train.py                  # Training and evaluation entry point
+├── datasetConfig.py          # Adjust the location of files according to own storage
+└── LICENSE.md
+```
+ 
+> The original RGB and NIR images are **not** distributed here. Download them from the [original HSI-Road repository](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road).
+
+---
 
 ## Input Configurations
 
@@ -59,7 +82,7 @@ HSI-Road Pair ──┼──► RGB_reg  (Registered Low-Res RGB:      [3, 192,
 
 ## Usage
  
-### Original RGB to Co-Registered RGB Processing
+### Registering Original RGB to NIR Space
  
 Register the original RGB images to NIR space using the provided alignment transforms:
  
@@ -78,42 +101,36 @@ python registration/rgbNirAlignment.py \
 
  ### Training Segmentation Models
 
-Run semantic segmentation model training across input modalities:
+Train segmentation models across input modalities:
 
 ```bash
-python train.py                                    # run everything
-python train.py --modalities orig_NIR relabel_NIR  # Example: specific modalities training
-python train.py --architectures unet segformer     # Example: specific models training
-python train.py --dry-run                          # sanity-check data loading only
-
+python train.py                                     # run everything
+python train.py --architectures unet segformer      # train specific models
+python train.py --modalities orig_NIR relabel_NIR   # train specific modalities
 ```
-
-| Option / Argument | Description |
-| --- | --- |
-| `--modalities` | Select specific input modalities to train (default: all) |
-| `--architectures` | Select specific model architectures to train (default: all) |
-| `--dry-run` | Sanity-check data loading only without running training |
 
 **Supported Architectures:**
 
-| Option / Argument | Description |
-| --- | --- |
+| Value | Description |
+| :--- | :--- |
 | `unet` | U-Net with EfficientNet-B0 |
 | `deeplabv3plus` | DeepLabV3+ with EfficientNet-B0 |
 | `segformer` | SegFormer with MiT-B0 |
-| `unet_cbam` | CBAM augmented U-Net with EfficientNet-B0 |
+| `unet_cbam` | CBAM-augmented U-Net with EfficientNet-B0 |
 | `upernettransformer` | UPerNet with MiT-B0 |
 | `upernetcnn` | UPerNet with EfficientNet-B0 |
 
 **Supported Modalities:**
 
-* `orig_RGB`
-* `orig_NIR`
-* `orig_relabel_RGB`
-* `align_relabel_RGB`
-* `relabel_NIR`
-* `Fusion_OrigClasses`
-* `Fusion_Align_Rel`
+| Value | Input Modality | Train Model with Labels? |
+| :--- | :--- | :--- |
+| `orig_RGB` | RGB<sub>ori</sub> | Original binary masks |
+| `orig_NIR` | NIR | Original binary masks |
+| `orig_relabel_RGB` | RGB<sub>ori</sub> | Relabelled six-class masks |
+| `align_relabel_RGB` | RGB<sub>reg</sub> | Relabelled aligned masks |
+| `relabel_NIR` | NIR | Relabelled aligned masks |
+| `Fusion_OrigClasses` | RGBN<sub>stk</sub> | Original binary masks |
+| `Fusion_Align_Rel` | RGBN<sub>stk</sub> | Relabelled aligned masks |
 
 ---
 
