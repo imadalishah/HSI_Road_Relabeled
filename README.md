@@ -17,6 +17,8 @@ Official repository for the manuscript: **"[HSI-Road Relabelled: Surface-Aware R
  
 > ⚠️ **Repository status**
 >
+> **[03-Dec-2026] In Progress:** Direct Google Colab and Kaggle notebooks
+>  
 > **[02-Dec-2026] Release:** [Registration](https://github.com/imadalishah/HSI_Road_Relabeled/tree/main/registration) code and allied metadata
 >
 > **[01-Dec-2026] Release:** [Relabelled](https://github.com/imadalishah/HSI_Road_Relabeled/tree/main/masks/relabelledRGB) and [Aligned](https://github.com/imadalishah/HSI_Road_Relabeled/tree/main/masks/relabelledAligned) annotations, [Data-split](https://github.com/imadalishah/HSI_Road_Relabeled/blob/main/hsi_road_splits.json), and Codebase ([train.py](https://github.com/imadalishah/HSI_Road_Relabeled/blob/main/train.py))
