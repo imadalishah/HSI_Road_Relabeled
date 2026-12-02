@@ -84,7 +84,7 @@ python rgbNirAlignment.py \
  
 ---
 
-### Key Dataset Findings
+### Key Relabelled Dataset Findings
 
 * **$\text{RGB}_{\text{ori}}$** achieves the highest overall performance across SSMs and Class wise metrics.
 * **$\text{RGBN}_{\text{stk}}$** consistently improves over both single-modal **$\text{RGB}_{\text{reg}}$** and **$\text{NIR}$** for 5 out of 6 evaluated SSMs.
