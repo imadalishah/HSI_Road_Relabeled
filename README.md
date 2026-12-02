@@ -18,7 +18,7 @@ Official repository for the manuscript: **"[HSI-Road Relabelled: Surface-Aware R
 
 The Original HSI-Road dataset provides paired RGB and 25-channel NIR images with binary masks but no surface-level labels. This repository introduces a manually relabelled six-class taxonomy (**Background**, **Asphalt**, **Concrete**, **Dirt**, **Water**, and **Grass**) and an RGB-to-NIR registration pipeline with corresponding registered annotations.
 
-Six semantic segmentation models are evaluated across four input modal configurations:
+Six semantic segmentation models are evaluated across four input modality configurations:
 * **$\text{RGB}_{\text{ori}}$**: Original-resolution RGB.
 * **$\text{RGB}_{\text{reg}}$**: Registered low-resolution RGB aligned with NIR space.
 * **$\text{NIR}$**: 25-channel Near-Infrared images.
@@ -38,8 +38,8 @@ We refine the binary road masks into six detailed surface and off-road categorie
 | **1** | **Asphalt** | Paved asphalt roadways |
 | **2** | **Concrete** | Concrete paths and road sections |
 | **3** | **Dirt** | Unpaved dirt roads, soil tracks, and gravel paths |
-| **4** | **Water** | Puddles, water bodies, and open drain/ditches |
-| **5** | **Grass** | Road side drivable grassy patches |
+| **4** | **Water** | Puddles, water bodies, and open drains/ditches |
+| **5** | **Grass** | Roadside drivable grassy patches |
 
 ---
  
@@ -49,7 +49,7 @@ We refine the binary road masks into six detailed surface and off-road categorie
 .
 ├── images/
 │   ├── original/             # Original RGB and NIR tif files
-│   └── align/                # RGB-to-NIR aligned images
+│   └── aligned/              # RGB-to-NIR aligned images
 ├── masks/
 │   ├── relabelledRGB/        # Six-class masks for the original-resolution RGB images
 │   └── relabelledAligned/    # Six-class masks registered to NIR space
@@ -58,7 +58,7 @@ We refine the binary road masks into six detailed surface and off-road categorie
 │   └── alignment_transforms.csv
 ├── hsi_road_splits.json      # Train/val/test split
 ├── train.py                  # Training and evaluation entry point
-├── datasetConfig.py          # Adjust the location of files according to own storage
+├── datasetConfig.py          # Dataset paths; edit to match your own storage
 └── LICENSE.md
 ```
  
@@ -70,25 +70,29 @@ We refine the binary road masks into six detailed surface and off-road categorie
 
 The evaluation pipeline tests [SMP library](https://github.com/qubvel-org/segmentation_models.pytorch) based models across 4 distinct input modality configurations to analyze multimodal surface perception:
 
-```text
-                ┌──► RGB_ori  (Original High-Res RGB:       [3, 704, 1280])
+<pre>
+                ┌──► RGB<sub>ori</sub>    (Original High-Res RGB:       [3, 704, 1280])
                 │
-HSI-Road Pair ──┼──► RGB_reg  (Registered Low-Res RGB:      [3, 192, 384])
+HSI-Road Pair ──┼──► RGB<sub>reg</sub>    (Registered Low-Res RGB:      [3, 192, 384])
                 │
-                ├──► NIR      (25-Channel Near-Infrared:    [25, 192, 384])
+                ├──► NIR       (25-Channel Near-Infrared:    [25, 192, 384])
                 │
-                └──► RGBN_stk (Channel-stacked RGB_reg+NIR: [28, 192, 384])
-```
+                └──► RGBN<sub>stk</sub>   (Channel-stacked RGB<sub>reg</sub>+NIR:   [28, 192, 384])
+</pre>
 
 ## Usage
+
+### Setup
+ 
+After downloading the original HSI-Road images, edit `datasetConfig.py` so the image, mask, and split paths match your own storage layout.
  
 ### Registering Original RGB to NIR Space
  
-Register the original RGB images to NIR space using the provided alignment transforms:
+Register the RGB<sub>ori</sub> images to RGB<sub>reg</sub> using the provided alignment transforms:
  
 ```bash
 python registration/rgbNirAlignment.py \
-    --transforms      registration/alignment_transforms.csv \
+    --transforms registration/alignment_transforms.csv \
     --images-dir images/original \
     --rgb-output-dir images/aligned
 ```
@@ -99,7 +103,7 @@ python registration/rgbNirAlignment.py \
 | `--images-dir` | Directory containing the original HSI-Road images |
 | `--rgb-output-dir` | Output directory for the registered RGB images |
 
- ### Training Segmentation Models
+### Training Segmentation Models
 
 Train segmentation models across input modalities:
 
@@ -122,7 +126,7 @@ python train.py --modalities orig_NIR relabel_NIR   # train specific modalities
 
 **Supported Modalities:**
 
-| Value | Input Modality | Train Model with Labels? |
+| Value | Input Modality | Training Labels |
 | :--- | :--- | :--- |
 | `orig_RGB` | RGB<sub>ori</sub> | Original binary masks |
 | `orig_NIR` | NIR | Original binary masks |
@@ -134,9 +138,9 @@ python train.py --modalities orig_NIR relabel_NIR   # train specific modalities
 
 ---
 
-### Key Relabelled Dataset Findings
+## Key Relabelled Dataset Findings
 
-* **$\text{RGB}_{\text{ori}}$** achieves the highest overall performance across models and Class wise metrics.
+* **$\text{RGB}_{\text{ori}}$** achieves the highest overall performance across models and class-wise metrics.
 * **$\text{RGBN}_{\text{stk}}$** consistently improves over both single-modal **$\text{RGB}_{\text{reg}}$** and **$\text{NIR}$** for 5 out of 6 evaluated models.
 * **Water** shows the most significant, consistent class-level gain under $\text{RGBN}_{\text{stk}}$, while **Grass** segmentation performance remains heavily configuration-dependent.
 
