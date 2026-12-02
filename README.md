@@ -71,9 +71,25 @@ HSI-Road Pair ──┼──► RGB_reg  (Registered Low-Res RGB:      [3, 192,
 
 ---
 
+## Usage
+ 
 ### $\text{RGB}_{\text{ori}}$ to $\text{RGB}_{\text{reg}}$ Processing
-python rgbNirAlignment.py --transforms alignment_transforms.csv --images-dir hsi_road/images --rgb-output-dir data/images/aligned
-
+ 
+Register the original RGB images to NIR space using the provided alignment transforms:
+ 
+```bash
+python rgbNirAlignment.py \
+    --transforms alignment_transforms.csv \
+    --images-dir hsi_road/images \
+    --rgb-output-dir data/images/aligned
+```
+ 
+| Argument | Description |
+| :--- | :--- |
+| `--transforms` | CSV file with the per-image alignment transforms |
+| `--images-dir` | Directory containing the original HSI-Road images |
+| `--rgb-output-dir` | Output directory for the registered RGB images |
+ 
 ---
 
 ## License
