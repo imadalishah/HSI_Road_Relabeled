@@ -2,6 +2,17 @@
 
 Official repository for the manuscript: **"[HSI-Road Relabelled: Surface-Aware Road-Scene Segmentation](https://doi.org/10.48550/arXiv.2609.12151)"**
 
+[![Run In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/imadalishah/HSI_Road_Relabeled/blob/main/notebook.ipynb) [![Run In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/imadalishah/HSI_Road_Relabeled/blob/main/notebook.ipynb)
+[![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](requirements.txt)
+[![PyTorch](https://img.shields.io/badge/PyTorch-ee4c2c.svg?logo=pytorch&logoColor=white)](https://pytorch.org/)
+![Views](https://komarev.com/ghpvc/?username=imadalishah-HSI-Road-Relabeled&label=Views&color=blue)
+
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE.md)
+[![Original Dataset](https://img.shields.io/badge/Original-HSI--Road-green.svg)](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road)
+[![arXiv](https://img.shields.io/badge/arXiv-2609.12151-b31b1b.svg)](https://doi.org/10.48550/arXiv.2609.12151)
+[![Annotations](https://img.shields.io/badge/Download-Relabelled%20Masks-orange.svg)](https://github.com/imadalishah/HSI_Road_Relabeled/tree/main/masks)
+[![Cite](https://img.shields.io/badge/Cite-BibTeX-blue.svg)](#acknowledgement)
+
 > **Important:** Any use of this dataset, in any form, must adhere to the non-commercial and distribution license of the [original HSI-Road dataset](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road).
  
 > ⚠️ **Repository status**
