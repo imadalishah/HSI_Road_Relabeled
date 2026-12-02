@@ -30,9 +30,6 @@ wget https://hsiroad-sh.oss-cn-shanghai.aliyuncs.com/hsi_road.tar.gz
 tar -xvf hsi_road.tar.gz
 ```
  
-You should then have `hsi_road/images/` holding `{id}_rgb.tif` and `{id}_nir.tif` (plus `{id}_vis.tif`,
-which is not used), for 3,799 scenes with IDs `000000` to `003798`.
- 
 ### 3. Create the registered RGB
  
 Run from the repository root:
