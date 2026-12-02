@@ -14,9 +14,8 @@ Official repository for the manuscript: **"[HSI-Road Relabeled: Surface-Aware Ro
 > - Dataset split [JSON](https://github.com/imadalishah/HSI_Road_Relabeled/blob/main/hsi_road_splits.json)
 > - Training codebase
 >
-> **[10-Sep-2026] Coming Soon:**
-> - RGB-to-NIR registration code and metadata
-> - Model configurations and benchmark evaluation scripts
+> **[10-Sep-2026] Initial Commits:**
+> - Manuscript details and contribution
 
 ---
 
