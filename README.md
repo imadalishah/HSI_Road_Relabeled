@@ -7,7 +7,7 @@ Official repository for the manuscript: **"[HSI-Road Relabelled: Surface-Aware R
 > ⚠️ **Release Status:**
 >
 > **[02-Dec-2026] Release:**
-> - [Registration](https://github.com/imadalishah/HSI_Road_Relabeled/tree/main/registration) code and required metadata
+> - [Registration](https://github.com/imadalishah/HSI_Road_Relabeled/tree/main/registration) code and allied metadata
 >
 > **[01-Dec-2026] Release:**
 > - [Relabelled](https://github.com/imadalishah/HSI_Road_Relabeled/tree/main/masks/relabelledRGB) and [aligned (RGB-to-NIR)](https://github.com/imadalishah/HSI_Road_Relabeled/tree/main/masks/relabelledAligned) annotation masks
@@ -127,6 +127,15 @@ For Original HSI-Road Dataset:
 
 ```
 
-```
+For SMP Library:
 
+```bibtex
+@misc{Iakubovskii:2019,
+  Author = {Pavel Iakubovskii},
+  Title = {Segmentation Models Pytorch},
+  Year = {2019},
+  Publisher = {GitHub},
+  Journal = {GitHub repository},
+  Howpublished = {\url{https://github.com/qubvel/segmentation_models.pytorch}}
+}
 ```
