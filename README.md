@@ -5,7 +5,7 @@ Official repository for the manuscript: **"[HSI-Road Relabelled: Surface-Aware R
 [![Run In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/imadalishah/HSI_Road_Relabeled/blob/main/notebook.ipynb) [![Run In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/imadalishah/HSI_Road_Relabeled/blob/main/notebook.ipynb)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](requirements.txt)
 [![PyTorch](https://img.shields.io/badge/PyTorch-ee4c2c.svg?logo=pytorch&logoColor=white)](https://pytorch.org/)
-![Views](https://komarev.com/ghpvc/?username=imadalishah-HSI-Road-Relabeled&label=Views&color=blue)
+![Visitors](https://komarev.com/ghpvc/?username=imadalishah-HSI-Road-Relabeled&label=Views&color=blue)
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE.md)
 [![Original Dataset](https://img.shields.io/badge/Original-HSI--Road-green.svg)](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road)
