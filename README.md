@@ -75,7 +75,46 @@ python registration/rgbNirAlignment.py \
 | `--transforms` | CSV file with the per-image alignment transforms |
 | `--images-dir` | Directory containing the original HSI-Road images |
 | `--rgb-output-dir` | Output directory for the registered RGB images |
- 
+
+ ### Training Segmentation Models
+
+Run semantic segmentation model training across input modalities:
+
+```bash
+python train.py                                    # run everything
+python train.py --modalities orig_NIR relabel_NIR  # Example: specific modalities training
+python train.py --architectures unet segformer     # Example: specific models training
+python train.py --dry-run                          # sanity-check data loading only
+
+```
+
+| Option / Argument | Description |
+| --- | --- |
+| `--modalities` | Select specific input modalities to train (default: all) |
+| `--architectures` | Select specific model architectures to train (default: all) |
+| `--dry-run` | Sanity-check data loading only without running training |
+
+**Supported Architectures:**
+
+| Option / Argument | Description |
+| --- | --- |
+| `unet` | U-Net with EfficientNet-B0 |
+| `deeplabv3plus` | DeepLabV3+ with EfficientNet-B0 |
+| `segformer` | SegFormer with MiT-B0 |
+| `unet_cbam` | CBAM augmented U-Net with EfficientNet-B0 |
+| `upernettransformer` | UPerNet with MiT-B0 |
+| `upernetcnn` | UPerNet with EfficientNet-B0 |
+
+**Supported Modalities:**
+
+* `orig_RGB`
+* `orig_NIR`
+* `orig_relabel_RGB`
+* `align_relabel_RGB`
+* `relabel_NIR`
+* `Fusion_OrigClasses`
+* `Fusion_Align_Rel`
+
 ---
 
 ### Key Relabelled Dataset Findings
