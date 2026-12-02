@@ -65,7 +65,7 @@ HSI-Road Pair ──┼──► RGB_reg  (Registered Low-Res RGB:      [3, 192,
 
 ## Usage
  
-### $\text{RGB}_{\text{ori}}$ to $\text{RGB}_{\text{reg}}$ Processing
+### Original RGB to Co-Registered RGB Processing
  
 Register the original RGB images to NIR space using the provided alignment transforms:
  
