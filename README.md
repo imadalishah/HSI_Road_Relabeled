@@ -29,7 +29,7 @@ Official repository for the manuscript: **"[HSI-Road Relabelled: Surface-Aware R
 
 ## Background
 
-The Original HSI-Road dataset provides paired RGB and 25-channel NIR images with binary masks but no surface-level labels. This repository introduces a manually relabelled six-class taxonomy (**Background**, **Asphalt**, **Concrete**, **Dirt**, **Water**, and **Grass**) and an RGB-to-NIR registration pipeline with corresponding registered annotations.
+The Original HSI-Road dataset provides paired RGB and 25-channel NIR images with binary masks but no surface-level labels. This repository introduces a manually relabelled six-class taxonomy and an RGB-to-NIR registration pipeline with corresponding registered annotations.
 
 Six semantic segmentation models are evaluated across four input modality configurations:
 * **$\text{RGB}_{\text{ori}}$**: Original-resolution RGB.
