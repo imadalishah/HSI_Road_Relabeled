@@ -1,5 +1,5 @@
 
-## Reproducing the registered RGB (RGB_reg)
+## Reproducing the registered RGB ($\text{RGB}_{\text{reg}}$)
  
 The HSI-Road RGB images (3 × 704 × 1280) and NIR cubes (25 × 192 × 384) are **not pixel-aligned**.
 We registered every RGB image onto the NIR grid once and release the **per-image transforms** in
