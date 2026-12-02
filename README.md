@@ -50,7 +50,7 @@ We refine the binary road masks into six detailed surface and off-road categorie
 
 ## Input Configurations
 
-The evaluation pipeline tests 6 models across 4 distinct input modality configurations to analyze multimodal surface perception:
+The evaluation pipeline tests [SMP library](https://github.com/qubvel-org/segmentation_models.pytorch) based models across 4 distinct input modality configurations to analyze multimodal surface perception:
 
 ```text
                 ┌──► RGB_ori  (Original High-Res RGB:       [3, 704, 1280])
