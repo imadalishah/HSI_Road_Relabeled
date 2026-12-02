@@ -24,7 +24,7 @@ Official repository for the manuscript: **"[HSI-Road Relabeled: Surface-Aware Ro
 
 The [HSI-Road](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road) dataset provides paired RGB and 25-channel NIR images with binary masks but no surface-level labels. This repository introduces a manually relabelled six-class taxonomy (**Background**, **Asphalt**, **Concrete**, **Dirt**, **Water**, and **Grass**) and an RGB-to-NIR registration pipeline with corresponding registered annotations.
 
-Six semantic segmentation models (SSMs) are evaluated across four input modal configurations:
+Six semantic segmentation models are evaluated across four input modal configurations:
 * **$\text{RGB}_{\text{ori}}$**: Original-resolution RGB.
 * **$\text{RGB}_{\text{reg}}$**: Registered low-resolution RGB aligned with NIR space.
 * **$\text{NIR}$**: 25-channel Near-Infrared images.
@@ -51,7 +51,7 @@ We refine the binary road masks into six detailed surface and off-road categorie
 
 ## Input Configurations
 
-The evaluation pipeline tests 6 SSMs across 4 distinct modal configurations to analyze multimodal surface perception:
+The evaluation pipeline tests 6 models across 4 distinct input modality configurations to analyze multimodal surface perception:
 
 ```text
                 ┌──► RGB_ori  (Original High-Res RGB:       [3, 704, 1280])
@@ -86,8 +86,8 @@ python rgbNirAlignment.py \
 
 ### Key Relabelled Dataset Findings
 
-* **$\text{RGB}_{\text{ori}}$** achieves the highest overall performance across SSMs and Class wise metrics.
-* **$\text{RGBN}_{\text{stk}}$** consistently improves over both single-modal **$\text{RGB}_{\text{reg}}$** and **$\text{NIR}$** for 5 out of 6 evaluated SSMs.
+* **$\text{RGB}_{\text{ori}}$** achieves the highest overall performance across models and Class wise metrics.
+* **$\text{RGBN}_{\text{stk}}$** consistently improves over both single-modal **$\text{RGB}_{\text{reg}}$** and **$\text{NIR}$** for 5 out of 6 evaluated models.
 * **Water** shows the most significant, consistent class-level gain under $\text{RGBN}_{\text{stk}}$, while **Grass** segmentation performance remains heavily configuration-dependent.
 
 ---
