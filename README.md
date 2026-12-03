@@ -17,7 +17,7 @@ Official repository for the manuscript: **"[HSI-Road Relabelled: Surface-Aware R
  
 > ⚠️ **Repository status**
 >
-> **[03-Dec-2026] In Progress:** Direct Google Colab and Kaggle notebooks
+> **[03-Dec-2026] Release:** Direct Google Colab and Kaggle notebooks
 >  
 > **[02-Dec-2026] Release:** [Registration](https://github.com/imadalishah/HSI_Road_Relabeled/tree/main/registration) code and allied metadata
 >
