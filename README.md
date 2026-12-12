@@ -150,6 +150,7 @@ python train.py --modalities orig_NIR relabel_NIR   # train specific modalities
 ---
 
 ## License
+![Visitors](https://komarev.com/ghpvc/?username=imadalishah-HSI-Road-Relabeled&label=Views&color=blue)
 
 * The **original raw RGB and 25-channel NIR images along with their masks** belong to the original [HSI-Road dataset](https://github.com/NUST-Machine-Intelligence-Laboratory/hsi_road). Please adhere to their outlined license.
 * The **6-class annotations (for original RGB and RGB+NIR aligned), registration pipeline, and allied code/data** in this repository are licensed under the [CC BY-NC 4.0](LICENSE.md).
@@ -157,7 +158,6 @@ python train.py --modalities orig_NIR relabel_NIR   # train specific modalities
 ---
 
 ## Acknowledgement
-![Visitors](https://komarev.com/ghpvc/?username=imadalishah-HSI-Road-Relabeled&label=Views&color=blue)
 
 If you use this repository in your work, please acknowledge the relevant contributors:
 
